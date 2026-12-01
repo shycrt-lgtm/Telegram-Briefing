@@ -485,7 +485,12 @@ def main():
             time.sleep(wait)
             now = datetime.now(KST)
         elif wait > 90 * 60:
-            print("발송 시각까지 90분 이상 남아 즉시 진행")
+            # GitHub 예약 실행이 몇 시간씩 늦게 시작되면 새벽·한밤에 실행될 수 있다(예: 12/2 01:36 발송 사고).
+            # 발송 시각보다 90분 넘게 이르면 발송하지 않고 끝낸다(시험용 dry-run 은 그대로 진행).
+            if not args.dry_run:
+                print(f"발송 시각({cfg['send_time']})까지 90분 이상 남음({now:%H:%M}) - 너무 이른 실행이라 발송하지 않음")
+                return
+            print("발송 시각까지 90분 이상 남아 즉시 진행(dry-run)")
 
     ctx = Ctx(cfg, args.local, now)
     text = build_message(ctx)
