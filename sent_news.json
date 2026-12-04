@@ -1,36 +1,6 @@
 {
- "last_sent": "2026-12-04",
+ "last_sent": "2026-12-05",
  "sent": [
-  {
-   "date": "2026-11-27",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzZ1BCSE9QSkJLRGFtWXpiRHRjMTBBTjR6QzRaX0k3ZHo5R0VDWGRRX0FnT1kwaHE1ZDU1ZnNzUEszajAya2FWbjl4alY3aHFOVlhkU2ZpeklXb215d1R2TnpFSk4ydktBLXo4Vg?oc=5",
-   "title": "(RE100 컨퍼런스) 김희성 BEP 의장 '고도 기다리듯' 멈춘 PPA 시장...\"변동성 버틸 전략 필요\"",
-   "source": "전기신문"
-  },
-  {
-   "date": "2026-11-27",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9laEdmeExEa0dDdUFWelA1VHJsX1ZZYjQtNjdPaERoTXpRV2twQ3VPU1B6bzBJRjJzYjVkS0plMDJVMFVNZTJPaVBFU2tHSXB5Q1hKRXNkQV9Wd9IBX0FVX3lxTE9vYTd4bHoydDRObEpoeEowZDgyV2FXVHY1SS1pM01sZV9wVFRKaDgwS1FTeEt3Mi1tYmxHZl81WFRaX3MybTNudHFQZHl6dU5PT2o1RjZmUXNpbXZsSC1v?oc=5",
-   "title": "[김경식의 이세계 ESG]전력시장 개혁을 막는 세 가지 도그마",
-   "source": "경향신문"
-  },
-  {
-   "date": "2026-11-27",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xUi1WNXlyNU5GVE5DRzFIVkw3dVJhQnh2WWRucE9yOUJ5dzh1OVZrMmdjVnFYdWlITlJIU1paZWRqV0ZwZXVFWm9fd3htSXZ0WXVYX1c2Rk11UEx1MTd6Z2JkQ1dFbG1LRG94Z2VB0gFuQVVfeXFMTnFSLVY1eXI1TkZUTkNHMUhWTDd1UmFCeHZZZG5wT3I5Qnl3OHU5VmsyZ2NWcVh1aUhOUkhTWlplZGpXRnBldUVab193eG1JdnRZdVhfVzZGTXVQTHUxN3pnYmRDV0VsbUtEb3hnZUE?oc=5",
-   "title": "신재생에너지 의무화(RPS) 내년 일몰···계약시장 출범",
-   "source": "가스신문"
-  },
-  {
-   "date": "2026-11-27",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mRlBSenRHa1otT1RVSTFMS2htajZSVy1ldlYxeFZUX2NoM1hBVzFBMmJBdXhVTzRSRnJhX0lxbVotZFhybWpLaXdJR0h5ZlM4ekNUYmxuaWhJbGI5dzVNQVptclFxMjJsR1HSAWpBVV95cUxOZkZQUnp0R2taLU9UVUkxTEtobWo2UlctZXZWMXhWVF9jaDNYQVcxQTJiQXV4VU80UkZyYV9JcW1aLWRYcm1qS2l3SUdIeWZTOHpDVGJsbmloSWxiOXc1TUFabXJRcTIybEdR?oc=5",
-   "title": "재생에너지 계약시장 전환 본격화…RPS 의무공급량 9407만REC 확정",
-   "source": "파인드비"
-  },
-  {
-   "date": "2026-11-27",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyM1BzVTRWZ0FqV0w2TUhTY2tsRXVqVzQ5b1dNd0ppcWNNX2xCUG5RSUJRcDNZdHl2dzBrVzNndzVsNDgwNnNVbG0xdTFwYkVMcWgxTkV6bTF4cmc5V01fNF9RMmpVaXdKSmfSAWpBVV95cUxQMjNQc1U0VmdBaldMNk1IU2NrbEV1alc0OW9XTXdKaXFjTV9sQlBuUUlCUXAzWXR5dncwa1czZ3c1bDQ4MDZzVWxtMXUxcGJFTHFoMU5Fem0xeHJnOVdNXzRfUTJqVWl3Skpn?oc=5",
-   "title": "EU ‘전력화 최우선’ 안보법…12차 전기본 원전 공론화는 파행",
-   "source": "파인드비"
-  },
   {
    "date": "2026-11-28",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tRmNIdmdiaVBnWWh0bG9UcGdUM1ZLVkMxTHZaYUg3LVVkdk43dk5sc1AxQmdhbmd2QVhwZEZqVGRMeDZGM3VGVFcwNGM1WXFhRDNsdDBscDRISEtIUUlkZXFRM1lCU0k?oc=5",
@@ -240,6 +210,36 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92ckNnNFBXSW5YV196SmVQMGE1VUxCc2YxWHVIdi1KSkQ5d1dnY2V3RzJEVTRZRExvWlJMd0VBdXFuUkpOSTFRMHZfTkw0TUJOQmNMYTNRdUFnOVVTeDFuMEZXQVJWVW1DNkE?oc=5",
    "title": "널뛰던 탄소배출권, 정부가 '가격 울타리' 친다",
    "source": "서울파이낸스"
+  },
+  {
+   "date": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtTWlXNVEyR3JWd095SVNZemowRE1PRUEzc3hJTXJPWTRUUXlQS1VfLUU5b2JKSGh3eEVKX2V6ZU9NTmJOdVlHU0dhbmVIbHVOb1NvOF9rd2hjOVhocnN3NlFsVnplS3fSAWtBVV95cUxPdlF5X2QwWV9LNVptV1cwUlRTYWpNRWhwOWZaNFdKZlZwWkU0Y3YxS0wxVURsVWczby0zQ3I3b2tTMHJHcWxtSHdTeEdLZTFvQ09GMjdULU1uNC1TSG5lUTA4UVYwUzladnFYdw?oc=5",
+   "title": "산업부, 플랜트 업계와 수주 확대 방안 모색",
+   "source": "이투뉴스"
+  },
+  {
+   "date": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTEgzOENDV1dBZ0JhNFFDdlRDMkxQZE9OWWJkZlEybXNqSDFkMHpielp0bXZHR3d0Q2NpSDY0czB3M0dPUXNiTGNNVWJkQ19BZnR0TnR1X01BUnB2TlFtNXNmOVRsb19VRGZsZEFrRGdHWDFHSHQ5ajAxWWM1dTdfNk96bS1DN3h2NlZN?oc=5",
+   "title": "[밴쿠버 조선일보]히트펌프 설치 보조금 1만 달러··· 교체 전 따져볼 점은 | 밴쿠버 뉴스",
+   "source": "밴쿠버 조선일보"
+  },
+  {
+   "date": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOejVid0tGR3A4elhaaktIU3hoT3N1OFY2Yk1oRS1wV09JUXA5Ti1mTGxTNTVVVHhLNE05NTlLWTRwQWFlVDNwM2twZjVtcXhxQ0hvWThNb3Y4LW1FUGM4UzRKNG1sc25GbUd1d0ZlSUZ2SWV1OXJoVGZfaFE4anhrUUhVcC1FOE5zUlBsM2lKcw?oc=5",
+   "title": "국제해운 탄소규제 또 불발… 속타는 한국 친환경 선박",
+   "source": "조선일보"
+  },
+  {
+   "date": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdjY4dTlGc0V4TGtLeDUxSF96UjYzSGVhUnAtNzh2dWw5Nm1FaHplU0FBM1l4VExHcjM3SVd1S18xTW5iRGJwUGNrZVNfdzVycTF3WEx4OEswR2VwWk01VnB5bkg3Ylh4M3hTNlF2NFhTSHV3N3EzWlZYV2xKU1lTV1dMR3lzVms0MVRDcWN3?oc=5",
+   "title": "한은 \"극심한 이상기후에 탄소 규제까지 겹치면 2028년 GDP 2.5% 감소\"",
+   "source": "조선일보"
+  },
+  {
+   "date": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PRXpHZ3l2NGZIM1kzSkp3ZkI3VU9OWU5GcDJQNVhCc21QUXNiaTFhQkVvaXdza0RSYkFCd3pzSFlCdU5PSHFweGp3YmF1S2dmNHR5ck9sUU9XVXptXzR6Z25lQmlVOVVwbDRkSdIBcEFVX3lxTE9EQkpsLW9hb19lbnl4SXFEZWJEVmViU3k5QXUyOEQ1SU8ydVJqTTFtdllKcS1fUnVkTnQta3VMY3RKcDVyVWh0ZTBGSlBhX0VSU25DTVlIZlY2X0h5Y1FpM3hjUENDWkRDTU42aG5hVVY?oc=5",
+   "title": "한전·브이피피랩, AI 기반 VPP 기술 활용해 전력시장 변화 대응 착수",
+   "source": "에너지플랫폼뉴스"
   }
  ]
 }
