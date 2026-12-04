@@ -31,6 +31,9 @@ jobs:
     timeout-minutes: 100
     steps:
       - uses: actions/checkout@v4
+        with:
+          # 예약 실행은 예약 시점 커밋을 받으므로, 늦게 시작해도 최신 발송 기록(sent_news.json)을 보도록 main 최신본을 받는다.
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
