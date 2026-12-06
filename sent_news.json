@@ -1,36 +1,6 @@
 {
- "last_sent": "2026-12-06",
+ "last_sent": "2026-12-07",
  "sent": [
-  {
-   "date": "2026-11-29",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9raXdwd0tfdUE2dmNOZnhGcGh6YVd0Y3NCNU1HM1ROV2YzYVFWbFhHSG9Yd1o2MGE4VVVScFZrZkcxZFBicUlkZ19pTUg5VFFOeXpaZW9fdGFWdXFZLW5Idlhn?oc=5",
-   "title": "[12차 전기본 의문점③] 누적된 전력계통 문제 어떻게 해결?",
-   "source": "뉴스;트리"
-  },
-  {
-   "date": "2026-11-29",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85RTFTQzVVRFFkTDZKTFZwcWlJY2NudEhVTGxmb1lWay14VEFuMTNJLXVwd2JtN0dxLThFbmxGU1hGUmNqOWU3SWZOZjdsVTFfaFhJdWFWMTZvNTZsRklwTkNuUnpNZw?oc=5",
-   "title": "12차 전기본의 숙제 “신규 대형원전 10기 안팎 필요”",
-   "source": "인사이트N파워"
-  },
-  {
-   "date": "2026-11-29",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uZjJXLXVrMWtmVktERXg0UDBOZnpmbmdkbU5MVzQwSzAzV3g3ZmhJc2NqZFAyQ280RFVENDlsNFJ1NGRCeEZUT3NLcERocXhiRC1ESG1oMEJMNmxHTVpmYVp3NnY1MGctRFE?oc=5",
-   "title": "NH투자증권, 네팔 벽돌공장 탄소금융 설계...미래 배출권을 설비 재원으로",
-   "source": "데일리팝"
-  },
-  {
-   "date": "2026-11-29",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jd1Rra1RFb0tuRFJTbnFraVZiUF94NjQ2NE1sVDRNX2xvREFMTUdkeTF4YVlHcGJydnNSWExiVlBFTzNLU2VFNEpVY0hqd3pCc01yM0xDMmFueVdGMW9jZG5ST2VzZw?oc=5",
-   "title": "\"낮에 전기 쓰면 요금 반값\"…한전, 제주서 '탐라는 전기예보' 시행",
-   "source": "파인드비"
-  },
-  {
-   "date": "2026-11-29",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MMG9aR0RKRlI5SW9XZGNneTJfWDlIYmJYbmRNVktzSEQ0V0ZPUG9pNW1QSlVSUGZJMTAzMTYxeVkwSGg3Y0JHVVdzNlgxczRsZUVxWmxEYm1PVjBaSTJFTm9BNnU?oc=5",
-   "title": "동서발전, ESS 확대로 호남권 전력계통 안정화 추진",
-   "source": "국토일보"
-  },
   {
    "date": "2026-11-30",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYk5IV2ZOYUQ3dnBwTVhQWUJZZlJGVHpwMlZQVlRkSTYzT3BjSHp5bGFTdHRtamkwZjdWcWxDYkF5bGlldU9lUC1Ra2xoQmNEQm4tWDJqcHlnLUk1dnFxelc4WE1uc3N2UW56SXFPMzlKdkt1OEVoNkVLelUtSW5Ya2tRemhKaGJOQ25rZ2VIMU0xbkNrZFBWbU5CSlF2UQ?oc=5",
@@ -240,6 +210,36 @@
    "link": "https://news.google.com/rss/articles/CBMi1gZBVV95cUxOaERzVXhSSW04d3FfdlFIT2pxNHRvQkZHSl9iWnZaVF91MVcxNVdKc21GSS1aa0QyaFdKRzkwNUxhQS15MExVcEhTX1htQk5KQlZGNHFsUE1oZFhienpvdGlReU9oNF9Bdnk0dmNJb1NkQTFLd3oyX2xwN3duTVk4VXRlUGFIZnpXWTFIb0FmSlZvU2NhTW1VQkZFSzBJY2paVGNLZ1ZzS3JKRHZmZnU3YW1PbDJVOTNuQ0RXRldTMDMtNGpmVktWcGwwanpYRENpdWE2TWJaX0xoLU1Vel9XNVYxTkRqRmYzLV9ibnZHX2RfS0M0UFU4eldGQU01UExwcURwM3VYVF9leFc0QlI5U0Znb2pPVENGM2xGNXVkLVJYOE9tUG9DdEZNeVVXRFA2WGVLUGJDNkd1S1lHUkpxUFp3bXVETHJ2MjVOd2k0N2dTZVpiVVZ6T2xLUVZ3a3FmOWtqNjB5ak9xMzBRdXZqRGJZTUJLUDlJUHpuMEN6OEdDQ0ZtNzkyQ1hMemkyZDRaTVd3Nm1tcUhRamtKc0NUUVdZTGppc0lSc3NLN2s1N3EwMXExYkNRWjFJWVUzakxyeS15R3BNUE5xbm1ZT3lIQmZ4MmZrUUJfd3d1aDJuMVFNV0dJRGRFMkxmZUE2TmhNMGdxdTlXRlNKdm9CZWVzNk00RG9XU1RTd2dfemV6bkJJamswczFlUVVnckQyYjlpdE9GaUxvUm1FcHMySzFMUktRaXpaY0FXQzNBV2xJOWdPcF9ucTQwZENMWGpCc1FRVEFsbnZQM1JYVEhHMXllbmItSWZLRFRGWXhQRWRkV24tUmlLRks1ajZicFowX2kyMnNhZi1sRkpIZVZ0S3EyMTMyclY5YThCb3dTR0VUTkFqVVhfRmJpaTFvcDVHNmFOLTVnTnpIYmNDbWZ1VUNCb0VuNG9HV3VTb3dONnRjTE43d0VoZVFYWXU3c0hjdWpZNmV4cmhZUUpwUkZzcE9YRXd6WnNVTk43WU83Y1d6eFU5Z05yRl9INFRvenBpZXNvZ3FzMUsxVUgtbENSOFotYkEyOFJ0Y1d2emdja05JSy1veFJJOGdPU0t4RDdjWUxyWElkUnl6OHpoaTYtMzh5V1NEeXFUdw?oc=5",
    "title": "기후부, 산업용 히트펌프 기술개발·실증 확대…공정열 전기화 속도",
    "source": "전자신문"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhZkVYYWtLZjBoRTBtVVZoYk5aemNfS2NCUWx2OFRDU2RMeXZvRFR3SUp4VFhTSDRTelpzaHJlbno2bGhUSUVPSElwN3JLQVo0dkVha2pwVkNaNUlaaE1TbnJWOXpKOEHSAWtBVV95cUxPQURLWXRWU3F1eEpvVzQ0TFVLaFFFZ1ZEWGlPVHpRSWFSMy1LSDk5cGtYUDNjX0MtV0RsMm9oSWg4NGhxOS03eFI2czVEM0FuX1loSmQ1VzBwQll4VWZyT094S21LRVFaZk5tMA?oc=5",
+   "title": "[칼럼] 전기요금 공론화 위원회부터",
+   "source": "이투뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yZkdJcjY5X3N2X3hxT1NDS0IyLVRWVmFxM2NWMU1DcGRWU0p4UG5LMzdUQmhFbWRNRGxQblA1TEUzTHVpZHpZTmFpUXJYd0s1bDBVQ0tSZmFLSXlBUmQ1U0lzRnA?oc=5",
+   "title": "가봉, 산림 탄소배출권 600만 톤 독일에 판매 합의",
+   "source": "기후에너지경제"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DbThYRVBNdVR4OTI0Mk5sa19hV1lLWk5tM04yMXVfeFp2M0dFUXIzUG5CUU1QbDJseEd4Wmh3NEdXVUhGMTdkWmYwd2EzMVdtZGZ6YS1oeXg3ZWF2d0dPdU9sc2NYTWc5UWszeQ?oc=5",
+   "title": "재생에너지 보급, PPA 활성화로 이어져야",
+   "source": "투데이에너지"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3d0JHaHpmN213Z3JRcGNiNHZ1Q1dkNHhXUDFIZExvcjFvekd5TVhVMjloYVIxS3Z2a0Fobl9aVFR6TWNQaFY5NjlsUU80M3ZybF9WS04zN1pSOFZNVlRiTDFZRk5RY1pyY3BHRkpR?oc=5",
+   "title": "부산시, 기후에너지환경부 ‘재생에너지 보급’ 공모사업 선정",
+   "source": "서프라이즈뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kclNOalB2Y01ObGFXRTJIX3V4NTdVaUR6UUhBZ0hraFNwUEU3ZW11aWpkMVZjMnd5cWtoZGo0UDhHdlBpRUwwR2pRQ1BiSmZiUHVCUUV2Z3BIcWYxSE9CeEtLa2NJQTVyUHdyWg?oc=5",
+   "title": "햇빛소득마을, 태양광부지·자금·계통연계 ‘과제’",
+   "source": "농수축산신문"
   }
  ]
 }
