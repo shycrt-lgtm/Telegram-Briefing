@@ -1,36 +1,6 @@
 {
- "last_sent": "2026-12-08",
+ "last_sent": "2026-12-09",
  "sent": [
-  {
-   "date": "2026-12-01",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pQndmblFWejhhd1pTUkpNdjllRE42Nml4RDJsSzVTSUM3U3ZITzVyelpDdXRuRTZod1pnS1hnTW5hcmpjdnBFRXZIcjY0ZVM1aGNjNG5XNlJzenkxd2lWaEpIT1VERlnSAWtBVV95cUxQRUR2bjNWQ3gwYmhUSnJvX1RNUmVuOWtGb2VvWXFDZlpwd0k3TTBRbVRjZlRkVmRtMkI5b1VBQTVyZmNzc0h1VGtLWVNJTEFBZEFuUS03RW1TMFNCV3k2S0xaaWh5cU5OMnhLSQ?oc=5",
-   "title": "원안위, 체코 원자력안전청과 APR1000 신규 원전 규제협력",
-   "source": "이투뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vSWxOd1hEOVNqRVl6TENXakxtbkpYNFBIcHBKdnlvNW9iTnJmVUw4Z09ISjBaQkJ3S0x5WWxOZHc4LVhraW1OQkhLTU9EVXdqby1ERExPOFQ0ektYZjh5bkc3SThlcUdy0gFrQVVfeXFMUElmRDdyQ2ZQMnN4UjZ5N2tiRkNILXZpV0pWcmxvMWFSOUpKSnRLY3Y4T3p1MzFSbnhFeTAxMWpMTW83bm5pRzl0QzRrZy1RTFdaWXk3blVxVUVoOUdMUUJ6aUF0MFRvaDFaV0k?oc=5",
-   "title": "산업부, 통상법무정책 제12호 발간",
-   "source": "이투뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEeG84akwwU1BFVUc2TktzdzFJWnpJd0ZhYXpVNmptVjVGdVJadThHeGhrVmNrSmxIT1FaQUV3YjlkVzRUY18wbmV5RUFjS2dwYzk4Ym9GWHJYemhvSUlIa0dyX1pYTUsx0gFrQVVfeXFMT2dEeFZVNEpQWkRXYncwM1RQT2s0UTZlbmNkdEoxX3NGVk5RaEs2Tkx5N0JEVWFlSHI1dGgtNUt4LUZIYWo2VVU3amY1ZjJSNkd0NFR0RVM5SlcwemJ5UkdHdzFtT2dIX0hIYjA?oc=5",
-   "title": "[칼럼] 거꾸로 가는 용도별 천연가스 요금",
-   "source": "이투뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5TjM1OW9TS3hudG9yUnd6eFhNZFZtNFlQU2dfT0FjUGZkMnhSZTZJTVNWcWUtODh2TE5HNU1MeWE3LVdsVEExNTd1alczcWFJcmNEc0xsQ0lqUHBGUkJHWjRydVNxVVnSAWtBVV95cUxOSU5UTGdWaXBzb085eDVkbHZfSVJCZ1lLSDZmQl90dEFzNUp1V2h5amtUSzE4bjFZbDFaT0l4V3A0M05wYnR1cHdlRXpFcjFrWVc0Z2E4cHdzbGhSV1kta1pBU0Vxd2kwMl9rdw?oc=5",
-   "title": "[이슈추적 ①] 지산지소(地産地消) 핵심자원은 열병합발전",
-   "source": "이투뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fdUh3Mkh2QW5UbnlDaWJ6dkpocE15d2lUMGN5NFJHME5fZUR1TjB5c3M5NzE4ZHlGRHM4alVqSFVFWTVzZ05YRmVTSXdQcXVibWQzcDRBOTRjbFFPY0ExN1ZzMFhkTktUS3YxMtIBcEFVX3lxTE54NkpXLU03WU9GMFJIeEhjNGpMNHVYUTdiVmt1NXRvNjlUNHNhUDVPZkNQcW51NWhIZmg5MWFsamFfdkNXd3o5dEdBakRfd1Z1NEN6MURWWGItcUJoVVVyQkp2REh6Q2s5c3oyM05UZlc?oc=5",
-   "title": "LNG 직수입 확대 속 닻 올린 ‘가스배관위’…공공성 확보·제도 개선 과제 산적",
-   "source": "전기신문"
-  },
   {
    "date": "2026-12-02",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aWXMtbG0yVUdGYTR3aXd1bzZMcldoVnZ4dWNLZUhSc1NEeXQtbmduaVpuLVNlNVpJUDNtR1ZqbVQyQTBOMGhUXzZMb3pyN3lGaHhMQk1NcGF0ZDBjOFlzUlFGLXlxa2vSAWtBVV95cUxQWTBHUEpCMHBCV0tDTEhUTEpvVUh2RTRtdDV2RXZ4OHhSN25lRTFWa2lfUTlSNTFyV3RVYmgtenQwNkx3ZnBMSGlEVWpUc1BvUmhWWmE0QUY0UDc0Umg4UW1rbU9fRHlaV2I0Yw?oc=5",
@@ -240,6 +210,36 @@
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1bWF5SXZYdGJSUHVnOVBmVWZjVWt4bl9OY3lOZ042d3A2R2FjaFVzZkZJZl9GRUFydE1JRk9hVmhYSGh3c21JYTdaOVd1Z25ZbTFvNWVXdmYyTWdSdUNQdG5mdHN0WXFnWGt1MXczNlFZOWM?oc=5",
    "title": "EQT CEO, 허가제 개혁 계기 파이프라인 증설 검토…레인지 인수로 LNG 물량 연 200만 톤 추가 가능",
    "source": "데이터투자"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlR3c3ZmU0NHVBOC00T0FRUFZ0SDVjNFNNcWVta2lNcFBLaTlzQmFXRjQxcEE5THNQVWk5T2RXNmYzLTUzRHo2dlJ1YzROYVdlVl9BcUVkX2M4d2taS3c0RXhVSHR4TWfSAWtBVV95cUxNT0JZWlhuekpNR3RtRXdidFFIYWo5NTJPb0htRVUtQUZOLUQ2NG5ybTI1UWhpSTVjYWRpcllFdHJOUWdMYkFrQTdJUE1hYXZWblFob1VQWlp0UU80MURSaGo5REtEdWNlMWkzNA?oc=5",
+   "title": "충북과기원, 산업부 '기계장비산업기술개발사업' 공모 선정",
+   "source": "이투뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByWk9qZHUyZW5uTG5SSjY4VVJodVRpQ3RtQXBLMmVxMzFVaEU2MVUyUmNvWGcyUGtOM3l3Rl9wbnlJWVg2VlBTd0RpN2lmSkxTUjZySGR0bWNINklOWlEwMXRTb08zdknSAWtBVV95cUxQb0pxcm5ta1N2NDQtcDZzQU1QRzhaR19wUXd1TjhhbkJJcjdyakJFSW92UXhMWmVIMWNhcmJMSkxFd29mRHVwQnhpRE0xOGh3WWpwMTM3WDUzVXgzNU5NYmY0ejRrb2lnOXR1SQ?oc=5",
+   "title": "에경연, AI·재생에너지 시대 에너지정책 개선방향 제시",
+   "source": "이투뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU0NyVHFNaDkyVHRFS2lhN1p0MHQwWFl6XzUybUJpZl9ieTZkaUhpejIwVS0yMzJuVWtCblBJU1dKLUVoZjRDeHBnRXl3aW9HYVBSQXdjRlZGLURVS3JoZDFkN0E2ODJuR3QzQTF6cTV6OVpndEJuQUpXSHRqOWs3aFE0ZkxXdk1tYVl0REE0bw?oc=5",
+   "title": "정부 부정 기류에… 삼성 평택 반도체 ‘전력난’ 우려",
+   "source": "조선일보"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZjYxRmlLS3ZZMGd1SkhJaUJDYkxkTm44SWgxZy1lQUtIQ3JOMWp4bFU2dTd1Vkg5dlFQdk9VZHlKQ01xZ1hrbkx5anRiYU5BWktlek5iekJuWVFUNU9uMVpBLXlvUzRHZ1l3eGd1UzBPTnJtQ0tRY2tTUzJSc2gwUG9YVkVIZk94bnBtOWFB?oc=5",
+   "title": "탈석탄 미룬 獨, 탈원전 접은 日… 주요국들, AI 시대 맞춰 정책 수정",
+   "source": "조선일보"
+  },
+  {
+   "date": "2026-12-09",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xa2t6SzNoOEdHc0JHaV9SSGRDZWt4bm5USDBaZHhvZzJKODVhZHRRLTlVRW1HRzZ4MnJxa3pGWVFYVjkyQ3hXT1BUVk9QejNnQjYwa1VzVExYT3JteUVITXhrQUJQa0Vsa1Q4UtIBcEFVX3lxTE1IZ0RINE1PZlFQOFVrUUs0ZndvS19NdUhoQnFEZTNWX3ZKcVA0R3ZCU1NPNFZZNjdlMEpWT18tY01kb2lJNmpsdWdjQTNXVjdKclFQRWVLWUE0RkZwQzJQakJ6eGdycTNzN2s2Y0hlenY?oc=5",
+   "title": "혼돈의 유럽 전력시장…한국에 던진 두 가지 숙제",
+   "source": "전기신문"
   }
  ]
 }
