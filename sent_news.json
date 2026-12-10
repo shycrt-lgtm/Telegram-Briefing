@@ -1,36 +1,6 @@
 {
- "last_sent": "2026-12-10",
+ "last_sent": "2026-12-11",
  "sent": [
-  {
-   "date": "2026-12-03",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMb0hZZ3BUWk03WjVZT1J1aW1zajc3RlpjbERkdXpEMGpXNmUtU3JxZXh3RVZMeWdLOFo4UGh3dlZ5LWp0MkhQZlU3NUZCcVVCc2FNWEU2UGdJMnQ0N0tZcnRCRndKT2l10gFrQVVfeXFMTVlRclFMWGoyaTk3Y2s5Q1RNZ0daRmR1MjVDZ3ZkYmtURXVXWGtGaGpOTDdaMmxRTVFwM0w4N3VLN1NIUDlZN3lxX3kzY1N1d1VRQk9ReWZqQ05RY1VPUVliblM2ZFoza3dhMTQ?oc=5",
-   "title": "동서발전, 에이치투와 국산 非리튬계 ESS로 日 전력시장 진출",
-   "source": "이투뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94ZHEyX0NMM0p3T05pZ3VxMkRCRHZWUVZ4SVNZMy16X0tjUENLeTRXZjJqeGxvaS1uclBJMWFINFlPd1RXaFpaRnhjeHlUeEVrQWU5YjVmQ1g5Z1ZDaWpVeV9wQ2QySzjSAWtBVV95cUxPd0JEeTJvR21HaUlfTGZtYy1lbF9KdUpVWTNpX3UyQkZ0MVBCbG04Mm1ZNG1zQ0NCV0dpMnllRGkzU1dyRFRHdnZfVFo2Q213STB5aHZqTDh5aU1URGlXV2F6ZVEyNlpscGpmSQ?oc=5",
-   "title": "한재연, 재생에너지 현장 목소리 담을 ‘RE정책연구소’ 세운다",
-   "source": "이투뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfNGZ4WVEwSk5pcVJkV0o4eENtdXBlY283cFdjXzB0WWpkMlJnRFpyZDI1cFhjUnhtLU9jaWNzYlJRSXM3Rndtbmp2WWhpSkVQTVk3Q1d6R2E2eGs?oc=5",
-   "title": "탄소포집 배출권 실적 인정…AI 시대 화력발전 탄소감축 대안 부상",
-   "source": "에너지경제신문"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VcGJOdkJFSnE5YWJmeFhsMVFrelJITGdnWUd6N0E1Y0tIMTdVbGZzN3ZncnVsMzBobnYtM3dub0J1Snk1a3dlOE1JTzVEUHEyM0lyUk5YZnZVV3VjamgxeVU2TTkxM1JtQWxSetIBcEFVX3lxTE8yNEtIcXVyc0wtdWJ3T3E1czRkLVFCUEhTTm5vekVXV3VhWE04bXRodXNtemFKOHBvRFBoakpiSndGU0ItdFFuN2drOHRxZkdlUW53c1IyWnJCcmhBMGoybHVTZ1kxVS1EYU5lNFdGeWY?oc=5",
-   "title": "CCUS·CDR 배출권거래제와 연계…탄소 감축·제거 시장 확대 ‘마중물’ 될까",
-   "source": "전기신문"
-  },
-  {
-   "date": "2026-12-03",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zdEVNMnY3SEJvMUdMTWx0OS12TXo1dkdmZ3l2QWhjRlEtVDBOQVcwdHNuVjhwMDVZa1ZBYnpsTXBpZkpaUkpsc3RKVFIza0tZMEY3djVfS2czODNu?oc=5",
-   "title": "[2027 예산] 기후부 15.8% 늘어난 25.2조…태양광·전력망전·전기차 속도",
-   "source": "뉴스핌"
-  },
   {
    "date": "2026-12-04",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zZW5WVnZ1RjhQQlJYSlVCSlFFMVFfNjFpZk02MnhXN1hxTzNOTHpVaU5pSzI4VVpoTWF2VWZxV3hJSkF6UVA5U0c1V3MzQkdpbnpwbTBnT0xWWVRXbUx2M1ltQjVaM0HSAWtBVV95cUxPbng1eUxNSGdHYnNZZ0JuWGp5eVY4ODhtOGJrdmhDN1I4Q2szRXVTM3JoZ0h0OWREeFNwZ19vaHYzU284UXAza3RxbjZjTGNzVTZtc3lDNGpOOUFBbTIzM1RkbVRxZDZqQWpLUQ?oc=5",
@@ -240,6 +210,36 @@
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VdjhmUF9LQUlzTHhtTXVTSGVVNUxvWkNaUEdOaUt3TVdaWEg1ZHdmUEtqY1dGc0Z4RUE2MlFjLXZwVTNpc3JITFhrbVhHVm84UGtERFE5Y3NHN1lBWE5JYkRzcw?oc=5",
    "title": "전력망 혁신부터 재생에너지 이익공유까지… 에너지 정책 전환 모색",
    "source": "환경포커스"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TUHBDSVd2RVJLeHJNc2xDdUM4OHQ1dHU5LWVlNm4yTHlHeW1DZUc5bDJhY0pmNGIwWGZWZUExNGpnRHVsN0RFeFN1bGFSTHRwdzNJcWYxYVh4b2thLV9YQm9na3RCcXM?oc=5",
+   "title": "\"석유 최고가격제 장기화는 재정부담·시장기능 약화\"",
+   "source": "이투뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Fek1ySHpxam12cWNHbjBZeFZfUkw1Um5iME5RYWlVT0d2Y3RVN2dOLWRuMV95YUx3VnNDcDNncUVOSkdnVGtUR1BSNEo0NU5vTmJScUpub1BRaGM?oc=5",
+   "title": "[단독] LNG·LPG ‘청정연료’ 지위 사라진다…정부, 이달 중 명칭 삭제",
+   "source": "에너지경제신문"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPOFFLZ2ZuVlJMWWgtUmZpUndGR29pQUQ0MENmT0FaWl9tZFU0akI0TXdwQUJ1VXkydmNDcFdHdFI2YVczQkVPXzlHM1BveHM2ODlqN0VBVTRYS1ZuYXVxNzNHdG51OE1RWnVyUDZQZF9CaXB4RE9oVTBrQXFPdFVsWWRmNm1lRlhRTkFUSGhXdnZDMG1lcTZXYVR4RmxHQncxeVNhdW1iaG9lTUNrYm5YN1d0X09xQUFHWndLbW5qT1BEaGVxd1JRUVQwa2hhRlYxZVRQRXZTMTZZX2o0QjJQeEFWMUlHdnhmdjg5dVZfX3dIZGpPMkFkUnlCc25jUTdaWVdaZThheWJteUFYOE00MQ?oc=5",
+   "title": "전기요금, 이제 전력회사가 먼저 챙긴다",
+   "source": "위클리코리아"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zVTk1SkRpSDVmN1hWQlJkTWx1TW53QVljN2V1ZVQ2ejdfRXZmWmdpVmpYUTJtOGJfTFl4UlliXzFYd0ppUUtxWXR6VFZveUh2ckpXdW5WcDJveDZzaUE?oc=5",
+   "title": "첨단산업 전력수요 급증에 탄소중립·녹색성장 기본계획 수립 지연",
+   "source": "기후에너지데이터뱅크"
+  },
+  {
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OT0EyMWRvdC1RM29FTGpPdHkwbjNrS3NxSkx5R2c3RkVlY2FPS3ZTWVhTMnVteFBKbjFBenNCWlJlNkxmWG4xaDhDQmx2bHlxRjl1dXpPY1B3dWhIVWJQQ9IBeEFVX3lxTFBILUd0ZWIxSFl4ZnZzVzhmMXQ4bzdlLWlrMW4yYTNHNWVPa3E0M0lkbzdzLXlhckxWNkhvNVFpV080S1l3Q1RYTXQyczFJdFY4Nkd1WVdia2tRNk0tZVBnYU5BZ1I5UDRaUHdQeWllVFR1NkpaSXI4bQ?oc=5",
+   "title": "부천열병합발전소 공사장서 2명 사상…소장 등 3명 입건",
+   "source": "뉴시스"
   }
  ]
 }
