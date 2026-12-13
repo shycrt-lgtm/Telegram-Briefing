@@ -1,36 +1,6 @@
 {
- "last_sent": "2026-12-13",
+ "last_sent": "2026-12-14",
  "sent": [
-  {
-   "date": "2026-12-06",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuQnZlM1BLZkZBeUQ5R3lrQi0zaXg5WFhxNjRWaW5jeEtNZjVwaVVSVDRUSzF5MHlXbm8xamdIaThzeUliZ2J0R1A3Rko2UzFBb2NjUzNPMFFBM1JKREU0RGhicHZpTUNmYmJoNDFB?oc=5",
-   "title": "[분석] 산업부 +기후부 ‘38.6조 슈퍼예산’ 미래 먹거리 선점",
-   "source": "투데이에너지"
-  },
-  {
-   "date": "2026-12-06",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uV3VmOUpRLXh0dGlXSXlERVhxOFlCUlBydUxpYXY0MnZrQVhsZjk3VUdmZDVsSXAtcFdvcVFzdlEyOFlaZTJ0dGU0Qm4tbm5kVmo1cERnR2F3TXgyRlRJWE1WcTZHQkY5cU53?oc=5",
-   "title": "25조 원 쏟고도 원전·SMR은 뒷전… 해마다 불어나는 보조금에 미래 투자 여력 잠식 우려",
-   "source": "독립신문"
-  },
-  {
-   "date": "2026-12-06",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZSXlQbm8wSEtQQmxZNTBOZF9KZGpLZS1YUEFmc05tYkxoMEZISTlDcDUxQjBNSl9pRHZGVVNtRWN5NFFlenZYVkR5X1l0T3B4Z0ZUR3VZZVFsUE1XX01qQ0VudTIySlNjYUZaQQ?oc=5",
-   "title": "구멍 뚫린 지자체 ‘탄소중립 녹색성장 기본계획’",
-   "source": "세상을 바꾸는 시민언론 민들레"
-  },
-  {
-   "date": "2026-12-06",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QOVk4eHd5QlRTN3lzb3dZLWREWWFKZXJheFRQRk1OZDl4Nk9ETUVyUDNlTW0wSWxFU2ctekNiaWNHM2pDOEpoNWhBTzFzYXdrejRIV29JMHRRb0xtbDYybA?oc=5",
-   "title": "경남도, SMR 세제지원 확대 법안 국회 통과 환영 “원전기업 투자 부담 낮추고 글로벌 SMR 시장 진출 뒷받침”",
-   "source": "세계타임즈"
-  },
-  {
-   "date": "2026-12-06",
-   "link": "https://news.google.com/rss/articles/CBMi1gZBVV95cUxOaERzVXhSSW04d3FfdlFIT2pxNHRvQkZHSl9iWnZaVF91MVcxNVdKc21GSS1aa0QyaFdKRzkwNUxhQS15MExVcEhTX1htQk5KQlZGNHFsUE1oZFhienpvdGlReU9oNF9Bdnk0dmNJb1NkQTFLd3oyX2xwN3duTVk4VXRlUGFIZnpXWTFIb0FmSlZvU2NhTW1VQkZFSzBJY2paVGNLZ1ZzS3JKRHZmZnU3YW1PbDJVOTNuQ0RXRldTMDMtNGpmVktWcGwwanpYRENpdWE2TWJaX0xoLU1Vel9XNVYxTkRqRmYzLV9ibnZHX2RfS0M0UFU4eldGQU01UExwcURwM3VYVF9leFc0QlI5U0Znb2pPVENGM2xGNXVkLVJYOE9tUG9DdEZNeVVXRFA2WGVLUGJDNkd1S1lHUkpxUFp3bXVETHJ2MjVOd2k0N2dTZVpiVVZ6T2xLUVZ3a3FmOWtqNjB5ak9xMzBRdXZqRGJZTUJLUDlJUHpuMEN6OEdDQ0ZtNzkyQ1hMemkyZDRaTVd3Nm1tcUhRamtKc0NUUVdZTGppc0lSc3NLN2s1N3EwMXExYkNRWjFJWVUzakxyeS15R3BNUE5xbm1ZT3lIQmZ4MmZrUUJfd3d1aDJuMVFNV0dJRGRFMkxmZUE2TmhNMGdxdTlXRlNKdm9CZWVzNk00RG9XU1RTd2dfemV6bkJJamswczFlUVVnckQyYjlpdE9GaUxvUm1FcHMySzFMUktRaXpaY0FXQzNBV2xJOWdPcF9ucTQwZENMWGpCc1FRVEFsbnZQM1JYVEhHMXllbmItSWZLRFRGWXhQRWRkV24tUmlLRks1ajZicFowX2kyMnNhZi1sRkpIZVZ0S3EyMTMyclY5YThCb3dTR0VUTkFqVVhfRmJpaTFvcDVHNmFOLTVnTnpIYmNDbWZ1VUNCb0VuNG9HV3VTb3dONnRjTE43d0VoZVFYWXU3c0hjdWpZNmV4cmhZUUpwUkZzcE9YRXd6WnNVTk43WU83Y1d6eFU5Z05yRl9INFRvenBpZXNvZ3FzMUsxVUgtbENSOFotYkEyOFJ0Y1d2emdja05JSy1veFJJOGdPU0t4RDdjWUxyWElkUnl6OHpoaTYtMzh5V1NEeXFUdw?oc=5",
-   "title": "기후부, 산업용 히트펌프 기술개발·실증 확대…공정열 전기화 속도",
-   "source": "전자신문"
-  },
   {
    "date": "2026-12-07",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhZkVYYWtLZjBoRTBtVVZoYk5aemNfS2NCUWx2OFRDU2RMeXZvRFR3SUp4VFhTSDRTelpzaHJlbno2bGhUSUVPSElwN3JLQVo0dkVha2pwVkNaNUlaaE1TbnJWOXpKOEHSAWtBVV95cUxPQURLWXRWU3F1eEpvVzQ0TFVLaFFFZ1ZEWGlPVHpRSWFSMy1LSDk5cGtYUDNjX0MtV0RsMm9oSWg4NGhxOS03eFI2czVEM0FuX1loSmQ1VzBwQll4VWZyT094S21LRVFaZk5tMA?oc=5",
@@ -240,6 +210,36 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90OTdRUFB5WnlBb1E5dG94TVd5YXlZY2gtb2c5VElaeHZ5MkM3SWt6YnRSU2FsUnJQRHVaaUo5XzUtRkR0TjBjaUVRZWlzTFZkQTFjOTZpNEpHUQ?oc=5",
    "title": "2년 만에 열리는 LNG열병합 본입찰…\"평택 반도체산단은 별도 트랙 전망\"",
    "source": "한국경제"
+  },
+  {
+   "date": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iQW1yU3FqUGlNWnI2OU1odWtyMnlCZ0plRXNmRGJmUkd2WlotT3ZlOUt1MGc5YjUxZ3ltZl94X1kzbnAwUm1GVW1zRHlvVFVXdVY2R21FcmlqWkgwUEZ6UmM5WUl3UUd1cVhjTg?oc=5",
+   "title": "[분석] 탄소중립 녹색성장 기본계획 2025년도 추진 결과",
+   "source": "투데이에너지"
+  },
+  {
+   "date": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fbmx3aS1aZlM1dmhxX2lpcTJaTXJORXJoQ2hxQUFTSGk3MGZDbTNyYzRUUFlmd2tqQTFWNHFZUGZsX0JmZ0M2OVV2X1VCTzZlbGtjU2JEV1ZMbWQwM1V2cmNTWUQtYzlORlFpbA?oc=5",
+   "title": "[사설] 겨울 전력망 구원투수 태양광, ‘폭설 쇼크’ 막을 계통운영 관건",
+   "source": "투데이에너지"
+  },
+  {
+   "date": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9EY3pVZnlucU9hNHFEN1ZYaGQyVFYyVjJncXlISXpvZ0s5UnF4bnBmcElDdzNiWHFxNjNCbzFsb1VpbU96TmZZenFIV1UzWmd4eGlJ?oc=5",
+   "title": "기후부, 영농형 태양광 전기안전 시설기준 신설…기술기준 71건 심의",
+   "source": "유스연합"
+  },
+  {
+   "date": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nR3RndUw1S1AyRWloc0lrQnA5aW1ISmJuQUhYOEFXMTdxWVNNdVFaeEpLd1NtczBOd3lQZHFKOWlpNHVMRlBUNnJPR1Vfanc2UlhGSW5hQkMtZzQzZzdv?oc=5",
+   "title": "정부, LNG 열병합발전소 신설 절차 돌입…‘탄소중립’ 딜레마 커지나",
+   "source": "경향신문"
+  },
+  {
+   "date": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XYnlnZHgyQzROdFktdjlTQkRscjF3TUd3dWhXQ1hmYk1KdUYtTXQ0NzdseTlOajhOYTlKN3BiMnNSLUs3VE9Dbnl1M3ZqWm9MVllmVGtiaGo2QzMtaEtwbHBiMWhRX3hfWTA3cDVSTm4?oc=5",
+   "title": "차 타야 빠른 도시 인천…“탄소중립 위해선 교통정책 바뀌어야”",
+   "source": "인천일보"
   }
  ]
 }
