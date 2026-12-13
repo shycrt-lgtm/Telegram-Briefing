@@ -341,7 +341,7 @@ def safe(ctx, title, fn):
 def _compose(ctx):
     d = ctx.today
     n_news = getattr(ctx, "news_n", None) or ctx.cfg["news_count"]
-    parts = [f"<b>[에너지 시장 일일 브리핑]</b> {md(d)}({WEEKDAY[d.weekday()]}) {ctx.cfg['send_time']}", ""]
+    parts = [f"<b>[에너지 시장 일일 브리핑]</b> {md(d)}({WEEKDAY[d.weekday()]})", ""]
     parts += safe(ctx, "계통한계가격(육지)", sec_smp)
     parts += safe(ctx, "발전소 가동현황 (TMS 기준)", sec_tms)
     if ctx.cfg.get("show_indicators", False):  # 시장지표는 현재 미표시(config.json 의 show_indicators 로 복원)
