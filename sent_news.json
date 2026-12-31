@@ -1,36 +1,6 @@
 {
- "last_sent": "2026-12-31",
+ "last_sent": "2027-01-01",
  "sent": [
-  {
-   "date": "2026-12-24",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTNXkxSzBFUjBjckhmWTI3c0ZEY29tR0U3cTJObjZXVEFTNTN4Ry1IaGVfaG04NU9RNWtadFNlbzJSa2VrTTZpaUFEWTdLdUxMbUhTS2JqQ1k3bHFFMW9uZ3o0RVYtMkZt0gFrQVVfeXFMTnlsTjJvdzc2LU9SUUNuckR2emg2TGQtVVBFVndJR0NTN1Itbm5Ea1owUmJOclNFWVlGeWFoZnRlMWdpSzJHUkhObDBDMHIxUG5oM2JDZWJEQXVXTWxRV19EeEkyLXFrR3UxNE0?oc=5",
-   "title": "열병합발전 용량입찰 ‘CHP 및 재생열원 비중’ 핵심요소로",
-   "source": "이투뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYS1xMHVkME4tMnFEQmh0U2VQSXFNQlM0YkkyYlN3eU5XejNrTXE3blUwcTRkaXlhbkF4cEQ4aHdFb21sM1VjYkxSVlNTVW1IYlpjYmR4bnpBWUtzNjFueHYtYUdJeXJVYzc3elQtLUozbzIzTXdkNXNPWUtYR1ZlTnlR?oc=5",
-   "title": "독일, 2029년 태양광·저장장치에 망 요금 부과…산업계는 비용 경고",
-   "source": "글로벌이코노믹"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUUFUxTVNRSC12YVNvZEZEMmxLalJ6VXFXeXA0clVSOVg3NzlKVDZJbUdhaHl1aXRjUXljLWlJaC1Qd1FFSVhDWDNtUUYtaHYyNm95bjQwZktXT1NYSUhocWxxUFJXTzQtdTJJcNIBcEFVX3lxTE9aVFZDdGZzb3Nzb3hxV25Tckp5WlVoc1MyekdfRUo1SEZLbWpKLVJ2Q2tZMDR1QVhVMFVBb2s2dXNFWllBWk0tQUpObGdHWUhWcFgxYWx2ajZIWGZTV2RySnVhTnFmZjRQajFvT1dRUjk?oc=5",
-   "title": "11차 전기본 LNG 용량시장 개막 눈앞…열 부문 비가격평가 40점으로 확대",
-   "source": "에너지플랫폼뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQklrbTlGdlpLLTQtaHV0OGtfZTA1aVZlMmo4c0hETlhOd01MZ0djUWxVS09fYjB1ZmNCVk84emlWQVpjRmtvVHZtWUFydkFZZ3dLWmZkZ1RJV2p1M0pzTDhEckU2QVE3ZlVheEhGcGRWYUJodHlKeTV6Y3dmNFB1Sm5UMF9iYlJaWE5faE9n?oc=5",
-   "title": "[사설] 원전지역 홀대하는 차등 전기요금제, 안 하느니 못하다",
-   "source": "국제신문"
-  },
-  {
-   "date": "2026-12-24",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NM2tuSy0wVEZYMHltQmNuRkR1dkFqWDNPa000YkhjU0U4UHRSTUlEQWZOTlhVNll5bldEMVlrZ3NFTm0xLWhkcDFEMHQwZGJmQmRhUlI3NU04V1RFWjVKdy1IOXp2LVFOMjJj0gFvQVVfeXFMTWV1NllxYlQ0bE90ODJxZW1BbDdQUXZfSjRxNWJ2d2w4X0FLYXpWZXl6a3NGOGVrbThEcW1sV3hua2hJT2RGMmFBVWRuSmQ4WXNyYVk4bWlpR1VhMElGTXRZWVZqME16QXR2WEJBa01F?oc=5",
-   "title": "[마켓H] AI가 키운 전력시장…두산에너빌리티 가스터빈 승부수",
-   "source": "한스경제"
-  },
   {
    "date": "2026-12-25",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WQS0xNVVpRTQyWVBaX1dPZERiVUNqa0xTUUE0c201T21xQUtaaDZac0Vwbk5vN19DZ3h5T3NlNkxFb3o2bDhQMFhBeUNSaHY3dWRvNWhWYW41c0pEaEpqY3djdVduM2FWZGlVUHdB?oc=5",
@@ -240,6 +210,36 @@
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CZVo2ekRhR29Qbk51d3hFTFNSRC1wRVVJQXNMVGU5QUgxZVNsS3ctaXZjOUNXNFh5M1ZjYVJwSEdxTEdHS2dJbHo0RFh6UUM4N0NXSlJHbXZ2blVxQnNkdlhB?oc=5",
    "title": "신규 액화천연가스(LNG) 열병합발전소 선정을 위한 용량시장 본입찰 추진",
    "source": "서울Pn"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jUk1RVXFwT1hRbkRwLVZmS2RmNHlXVnExcGlzQWhGOGJmT3Z1NG9FamFxTmphMlk0RUp1Uk40Q2t4TmpVeGFFUjRFLWZRcWE5eUliZnJGVkZFN1JWazhVdFZxcHF5T2PSAWtBVV95cUxNZUk1T1JNTHZySmo2S0p3V0t2NTdxTVhnRldUUTYzZUgtLWhJMVRaODNoTDgxSmFTUm5XT3QxSHlCbWtPMjZmQlBGcl94aE52Tm9NaFBEYk1zWl9VWXl6UWF6dVNIZXZvTmxJVQ?oc=5",
+   "title": "산업부, 주유소업계 노고에 첫 단독 포상식",
+   "source": "이투뉴스"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XYjI0WVNyek5YZUtZWklLM05zSWcyS3NDREMzdkFaUjdKNGxSQW1SSkF3bzNqTll6UEFSVVVmMklScWV0MTFZLUxFZ1F0U3Y0d0U2dkZVZXp1bkNyTThpR19OQUE4RWZnRTBsd3pn?oc=5",
+   "title": "[분석] 2027년 1월 도시가스 도매요금",
+   "source": "투데이에너지"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxZjFRR21yaFlnZjZpNFp5V0N4OF8zVTI0N0s5Z01ZaGlyUVVEN21pRnRWenIxaGt1MmNSaVZuYkhCOGVrMEYzYThRb1pHQQ?oc=5",
+   "title": "[신년사] 김성환 기후부 장관 “12차 전기본에 재생에너지·원전 조화…2040년 석탄발전 폐지”",
+   "source": "전자신문"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IQ29NSXVXcjJhSzNsWWlrMGdNWU1GcWtZMUZWbVhpQlBaVVg5MjVUM3lkVW1ZUHhUUzZ6UG4yTXcwYmpmUk9tMW40eHdGMUhjUmxKd0dKV1U4bHRUQmV3Uno2YjczVXJVTXlmQTc4TVFrMlE?oc=5",
+   "title": "재생에너지 20년 장기계약 시대, 발전사업자는 수익 안정성·정부는 발전단가 인하로 '윈-윈'",
+   "source": "비즈니스포스트"
+  },
+  {
+   "date": "2027-01-01",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wRndtMnQ0Zzk5VnAwQ1dXNjRJWlUyZ2lCczByU3ZnTFNiaS1OQWg1dU0wNXdzemZ6YWxzUUtBX3FjVXlNOVA0bWRLYklGSHAtN1kyZE1wVVlFVnVrUGhTVVktenRfb0pZR2szMm1jNDVnZ9IBckFVX3lxTE4wRndtMnQ0Zzk5VnAwQ1dXNjRJWlUyZ2lCczByU3ZnTFNiaS1OQWg1dU0wNXdzemZ6YWxzUUtBX3FjVXlNOVA0bWRLYklGSHAtN1kyZE1wVVlFVnVrUGhTVVktenRfb0pZR2szMm1jNDVnZw?oc=5",
+   "title": "한국지역난방공사, ‘Smart 전력계통 자동절체 시스템’ 5개 발전소 적용…기술 표준화 추진",
+   "source": "메가경제"
   }
  ]
 }
